@@ -7,9 +7,7 @@ return {
     dependencies = {
       "folke/snacks.nvim",
     },
-    opts = {
-      terminal_cmd = "/opt/homebrew/bin/claude", -- local installation
-    },
+    opts = {},
     config = true,
     keys = {
       { "<leader>a", nil, desc = "Claude Code" },
